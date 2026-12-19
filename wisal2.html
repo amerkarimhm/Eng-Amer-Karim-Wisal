@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>وصال — رسالة بتتفتح في ميعادها | Eng Amer Karim · AK125</title>
+<meta name="description" content="اكتب رسالة، اقفلها بخاتم شمع، وحدّد ميعادها. العدّاد بيعدّ لحد ما تفتح لوحدها.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Eng Amer Karim","identifier":"AK125","url":"https://eng-amer-karim.vercel.app/","sameAs":["https://github.com/amerkarim114-hab","https://www.youtube.com/@Elfolazy","https://www.instagram.com/amer_karim181","https://cv-amer.vercel.app/"]}
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:#120e18;color:#f4ecf7;line-height:1.75}
+a{color:#f6c7a1}
+header.top{position:sticky;top:0;z-index:20;background:rgba(18,14,24,.9);border-bottom:1px solid #33283f;backdrop-filter:blur(8px)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.topbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}
+.seal{width:32px;height:32px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e8b4a0,#8e2b3a 70%);box-shadow:0 2px 8px rgba(142,43,58,.5)}
+.brand small{display:block;font-weight:600;font-size:11.5px;color:#b9a8c4;letter-spacing:.3px}
+nav.main{margin-inline-start:auto;display:flex;gap:6px;flex-wrap:wrap}
+nav.main a{text-decoration:none;color:#e9dced;font-size:13.5px;font-weight:700;padding:7px 12px;border-radius:9px;border:1px solid #3a2e46;background:#1b1523}
+nav.main a:hover{background:#2a2135;border-color:#6b5480}
+button.snd{border:1px solid #3a2e46;background:#1b1523;border-radius:9px;padding:7px 12px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;color:#e9dced}
+button.snd[aria-pressed="true"]{background:#8e2b3a;color:#fff;border-color:#8e2b3a}
+section{padding:34px 0}
+h2{font-size:24px;margin:0 0 6px}
+p.lead{color:#b9a8c4;margin:0 0 18px;font-size:15px}
+.card{background:#1b1523;border:1px solid #33283f;border-radius:16px;box-shadow:0 8px 26px rgba(0,0,0,.35);padding:18px}
+#sceneWrap{border-radius:18px;overflow:hidden;border:1px solid #33283f}
+#sceneCanvas{display:block;width:100%;height:430px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:16px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}#sceneCanvas{height:300px}}
+label.row{display:block;margin:0 0 14px}
+label.row span{display:flex;justify-content:space-between;font-size:13.5px;font-weight:700;color:#e9dced;margin-bottom:5px}
+textarea,input[type=text],input[type=datetime-local],input[type=number]{width:100%;background:#120e18;border:1px solid #3a2e46;border-radius:10px;color:#f4ecf7;font:inherit;font-size:14px;padding:10px 12px}
+textarea{min-height:96px;resize:vertical}
+.btn{border:0;border-radius:11px;padding:11px 18px;font:inherit;font-weight:800;cursor:pointer;background:linear-gradient(180deg,#b3404f,#8e2b3a);color:#fff;box-shadow:0 4px 14px rgba(142,43,58,.35)}
+.btn.ghost{background:#241b2f;border:1px solid #4a3a5a;color:#e9dced;box-shadow:none}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 0}
+.cd div{background:#120e18;border:1px solid #3a2e46;border-radius:12px;padding:10px 6px;text-align:center}
+.cd b{display:block;font-size:24px;font-variant-numeric:tabular-nums;color:#f6c7a1}
+.cd em{font-style:normal;font-size:11.5px;color:#a794b3}
+.list{display:grid;gap:10px}
+.item{display:flex;gap:12px;align-items:center;justify-content:space-between;background:#120e18;border:1px solid #33283f;border-radius:12px;padding:10px 12px;flex-wrap:wrap}
+.item .t{font-weight:700;font-size:14px}
+.item .s{font-size:12px;color:#a794b3}
+.tag{font-size:11.5px;font-weight:800;padding:3px 9px;border-radius:999px;border:1px solid #4a3a5a;color:#cbb8d8}
+.tag.open{background:#1f3b2c;border-color:#2f6b4a;color:#a7e0bf}
+.note{font-size:12.5px;color:#a794b3}
+footer{border-top:1px solid #33283f;margin-top:20px;padding:22px 0;color:#b9a8c4;font-size:13px}
+footer .fw{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+#reveal{position:fixed;inset:0;background:rgba(10,7,14,.86);display:none;align-items:center;justify-content:center;padding:20px;z-index:60}
+#reveal.on{display:flex}
+#reveal .box{max-width:520px;width:100%;background:#1b1523;border:1px solid #6b5480;border-radius:18px;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#reveal h3{margin:0 0 10px;font-size:20px;color:#f6c7a1}
+#reveal p{white-space:pre-wrap;margin:0 0 16px;color:#f4ecf7}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap topbar">
+  <div class="brand"><span class="seal"></span><span>وصال<small>Eng Amer Karim · AK125</small></span></div>
+  <nav class="main"><a href="#write">اكتب</a><a href="#boxes">رسايلي</a><a href="#how">إزاي بيشتغل</a></nav>
+  <button class="snd" id="sndBtn" aria-pressed="false">الصوت: مقفول</button>
+</div></header>
+
+<section id="write"><div class="wrap">
+  <h2>رسالة بتتفتح في ميعادها</h2>
+  <p class="lead">اكتب اللي في نفسك، اقفلها بخاتم شمع، وحدّد الميعاد. العدّاد بيفضل يعدّ، والخاتم بيتكسر لوحده في ثانيته.</p>
+  <div id="sceneWrap"><canvas id="sceneCanvas"></canvas></div>
+  <div class="grid" style="margin-top:16px">
+    <div class="card">
+      <label class="row"><span>الرسالة</span><textarea id="txt" placeholder="اكتب هنا... الرسالة بتتخزن على جهازك بس."></textarea></label>
+      <label class="row"><span>ميعاد الفتح</span><input id="when" type="datetime-local"></label>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn" id="save">اقفلها بخاتم</button>
+        <button class="btn ghost" id="demo">جرّب ميعاد قريب (دقيقتين)</button>
+      </div>
+      <p class="note" style="margin:12px 0 0" id="msg"></p>
+    </div>
+    <div class="card">
+      <div class="note">أقرب رسالة لسه مقفولة</div>
+      <div class="t" id="nextT" style="font-weight:800;margin:4px 0 0">مفيش رسالة مقفولة</div>
+      <div class="cd"><div><b id="cdD">0</b><em>يوم</em></div><div><b id="cdH">0</b><em>ساعة</em></div><div><b id="cdM">0</b><em>دقيقة</em></div><div><b id="cdS">0</b><em>ثانية</em></div></div>
+      <p class="note" style="margin:12px 0 0" id="cdNote">العدّاد بيتحدّث كل ثانية.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="boxes"><div class="wrap">
+  <h2>رسايلي</h2>
+  <p class="lead">كل رسالة مكتوبة على جهازك (مفيش سيرفر، مفيش حساب).</p>
+  <div class="card"><div class="list" id="list"></div></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>إزاي بيشتغل</h2>
+  <div class="card">
+    <p style="margin:0 0 8px">الرسالة بتتخزن في <b>localStorage</b> على المتصفح بتاعك، مقفولة بميعاد (timestamp).</p>
+    <p style="margin:0 0 8px">العدّاد بيحسب الفرق بين الميعاد والوقت الحالي كل ثانية، ولما يوصل صفر الخاتم بيتكسر والرسالة بتظهر.</p>
+    <p class="note" style="margin:0">لو مسحت بيانات المتصفح الرسائل بتتمسح معاها. مفيش أي حاجة بتتبعت لأي مكان.</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap fw"><div>Eng Amer Karim · AK125</div><div><a href="#write">فوق ↑</a></div></div></footer>
+
+<div id="reveal"><div class="box"><h3 id="rvT">رسالة مفتوحة</h3><p id="rvB"></p><button class="btn" id="rvClose">تمام</button></div></div>
+
+<script>
+(function(){
+  "use strict";
+  var errs=[]; window.addEventListener("error",function(e){errs.push(String(e.message));});
+  var KEY="wisal.boxes.v1";
+  function load(){ try{ return JSON.parse(localStorage.getItem(KEY)||"[]"); }catch(e){ return []; } }
+  function save(a){ try{ localStorage.setItem(KEY,JSON.stringify(a)); }catch(e){ errs.push("save:"+e.message); } }
+  var el=function(id){return document.getElementById(id);};
+  function pad(n){ return (n<10?"0":"")+n; }
+
+  function diff(ts){ var d=ts-Date.now(); if(d<0) d=0; return {d:Math.floor(d/86400000),h:Math.floor(d/3600000)%24,m:Math.floor(d/60000)%60,s:Math.floor(d/1000)%60,ms:d}; }
+
+  function fmtDate(ts){ var d=new Date(ts); return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())+" "+pad(d.getHours())+":"+pad(d.getMinutes()); }
+
+  function renderList(){
+    var a=load(), out=[];
+    if(!a.length){ out.push('<div class="note">لسه مفيش رسائل. اكتب أول واحدة فوق.</div>'); }
+    a.slice().sort(function(x,y){return x.at-y.at;}).forEach(function(b){
+      var open=b.at<=Date.now(), dd=diff(b.at);
+      out.push('<div class="item"><div><div class="t">'+fmtDate(b.at)+'</div><div class="s">'+(b.body.length>70?b.body.slice(0,70)+"…":b.body)+'</div></div>'+
+        '<div style="display:flex;gap:8px;align-items:center"><span class="tag '+(open?"open":"")+'">'+(open?"مفتوحة":"مقفولة")+'</span>'+
+        '<button class="btn ghost" data-open="'+b.id+'">'+(open?"اقرأ":"العدّاد")+'</button>'+
+        '<button class="btn ghost" data-del="'+b.id+'">امسح</button></div></div>');
+    });
+    el("list").innerHTML=out.join("");
+    var btns=el("list").querySelectorAll("button");
+    for(var i=0;i<btns.length;i++){
+      btns[i].addEventListener("click",function(){
+        var id=this.getAttribute("data-open"), del=this.getAttribute("data-del");
+        if(del){ save(load().filter(function(b){return b.id!==del;})); renderList(); tick(); return; }
+        var b=load().filter(function(x){return x.id===id;})[0]; if(!b) return;
+        if(b.at<=Date.now()){ el("rvT").textContent="رسالة "+fmtDate(b.at); el("rvB").textContent=b.body; el("reveal").classList.add("on"); chime(660); }
+        else { el("msg").textContent="لسه مقفولة — فاضل "+diff(b.at).d+" يوم و"+diff(b.at).h+" ساعة."; }
+      });
+    }
+  }
+
+  function tick(){
+    var a=load().filter(function(b){return b.at>Date.now();}).sort(function(x,y){return x.at-y.at;});
+    if(!a.length){
+      el("nextT").textContent="مفيش رسالة مقفولة";
+      el("cdD").textContent="0"; el("cdH").textContent="0"; el("cdM").textContent="0"; el("cdS").textContent="0";
+      el("cdNote").textContent="اكتب رسالة وحدّد ميعادها.";
+      return;
+    }
+    var b=a[0], d=diff(b.at);
+    el("nextT").textContent="بتتفتح "+fmtDate(b.at);
+    el("cdD").textContent=d.d; el("cdH").textContent=pad(d.h); el("cdM").textContent=pad(d.m); el("cdS").textContent=pad(d.s);
+    el("cdNote").textContent="فاضل "+(d.d*24+d.h)+" ساعة تقريباً.";
+  }
+
+  el("save").addEventListener("click",function(){
+    var body=el("txt").value.trim(), w=el("when").value;
+    if(!body){ el("msg").textContent="اكتب حاجة الأول."; return; }
+    if(!w){ el("msg").textContent="حدّد الميعاد."; return; }
+    var at=new Date(w).getTime();
+    if(isNaN(at)){ el("msg").textContent="الميعاد مش مفهوم."; return; }
+    var a=load(); a.push({id:"b"+at+"-"+a.length,at:at,body:body}); save(a);
+    el("txt").value=""; el("msg").textContent="اتقفلت بخاتم — هتفتح "+fmtDate(at)+".";
+    chime(440); renderList(); tick();
+  });
+  el("demo").addEventListener("click",function(){
+    var d=new Date(Date.now()+120000);
+    el("when").value=d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())+"T"+pad(d.getHours())+":"+pad(d.getMinutes());
+    el("msg").textContent="الميعاد اتحدّد بعد دقيقتين — اكتب رسالة واضغط اقفلها.";
+  });
+  el("rvClose").addEventListener("click",function(){ el("reveal").classList.remove("on"); });
+
+  /* sound */
+  var actx=null, sndOn=false;
+  function chime(f){
+    if(!sndOn||!actx) return;
+    var o=actx.createOscillator(), g=actx.createGain();
+    o.type="sine"; o.frequency.value=f;
+    g.gain.value=0.0001; o.connect(g); g.connect(actx.destination);
+    var t=actx.currentTime;
+    g.gain.exponentialRampToValueAtTime(0.12,t+0.02); g.gain.exponentialRampToValueAtTime(0.0001,t+0.9);
+    o.start(t); o.stop(t+1);
+  }
+  el("sndBtn").addEventListener("click",function(){
+    sndOn=!sndOn; this.setAttribute("aria-pressed",String(sndOn)); this.textContent=sndOn?"الصوت: شغّال":"الصوت: مقفول";
+    if(sndOn){ if(!actx) actx=new (window.AudioContext||window.webkitAudioContext)(); if(actx.state==="suspended") actx.resume(); chime(520); }
+  });
+
+  /* scene: night desk */
+  var sc=el("sceneCanvas"), sx=sc.getContext("2d");
+  function drawScene(ts){
+    var dpr=window.devicePixelRatio||1,w=sc.clientWidth,h=sc.clientHeight;
+    if(sc.width!==Math.round(w*dpr)||sc.height!==Math.round(h*dpr)){ sc.width=Math.round(w*dpr); sc.height=Math.round(h*dpr); }
+    sx.setTransform(dpr,0,0,dpr,0,0); sx.clearRect(0,0,w,h); sx.direction="ltr";
+    var wall=sx.createLinearGradient(0,0,0,h*0.64);
+    wall.addColorStop(0,"#1a1226"); wall.addColorStop(1,"#2a1d38");
+    sx.fillStyle=wall; sx.fillRect(0,0,w,h*0.64);
+    /* window with night sky */
+    var wx=w*0.62, wy=h*0.06, ww=w*0.30, wh=h*0.42;
+    sx.fillStyle="#0b1020"; sx.fillRect(wx,wy,ww,wh);
+    for(var i=0;i<26;i++){
+      var px=wx+((i*37)%100)/100*ww, py=wy+((i*53)%100)/100*wh*0.8;
+      var tw=0.35+0.65*Math.abs(Math.sin(ts/900+i));
+      sx.fillStyle="rgba(255,255,255,"+tw.toFixed(2)+")"; sx.fillRect(px,py,2,2);
+    }
+    sx.fillStyle="rgba(246,199,161,0.92)"; sx.beginPath(); sx.arc(wx+ww*0.72,wy+wh*0.26,ww*0.075,0,Math.PI*2); sx.fill();
+    sx.fillStyle="#2a1d38"; sx.fillRect(wx+ww/2-3,wy,6,wh); sx.fillRect(wx,wy+wh/2-3,ww,6);
+    sx.strokeStyle="#3a2e46"; sx.lineWidth=6; sx.strokeRect(wx-3,wy-3,ww+6,wh+6);
+    /* desk */
+    sx.fillStyle="#4a3226"; sx.fillRect(0,h*0.64,w,h*0.36);
+    sx.fillStyle="#5d4030"; sx.fillRect(0,h*0.64,w,8);
+    sx.fillStyle="rgba(0,0,0,0.22)"; sx.fillRect(0,h*0.90,w,h*0.10);
+    /* lamp glow */
+    var gl=sx.createRadialGradient(w*0.22,h*0.42,10,w*0.22,h*0.42,w*0.34);
+    gl.addColorStop(0,"rgba(255,214,160,0.30)"); gl.addColorStop(1,"rgba(255,214,160,0)");
+    sx.fillStyle=gl; sx.beginPath(); sx.arc(w*0.22,h*0.42,w*0.34,0,Math.PI*2); sx.fill();
+    /* lamp light cone on desk */
+    var cone=sx.createLinearGradient(0,h*0.40,0,h*0.90);
+    cone.addColorStop(0,"rgba(255,214,160,0.26)"); cone.addColorStop(1,"rgba(255,214,160,0.02)");
+    sx.fillStyle=cone; sx.beginPath(); sx.moveTo(w*0.195,h*0.40); sx.lineTo(w*0.245,h*0.40); sx.lineTo(w*0.42,h*0.92); sx.lineTo(w*0.02,h*0.92); sx.closePath(); sx.fill();
+    /* book on desk */
+    sx.save(); sx.translate(w*0.83,h*0.80); sx.rotate(0.05);
+    sx.fillStyle="rgba(0,0,0,0.28)"; sx.fillRect(4,6,w*0.13,h*0.045);
+    sx.fillStyle="#5c2b3a"; sx.fillRect(0,0,w*0.13,h*0.045);
+    sx.fillStyle="#f3e7d8"; sx.fillRect(2,2,w*0.126,h*0.010);
+    sx.restore();
+    /* lamp */
+    sx.fillStyle="#8e2b3a"; sx.beginPath(); sx.moveTo(w*0.17,h*0.30); sx.lineTo(w*0.27,h*0.30); sx.lineTo(w*0.245,h*0.40); sx.lineTo(w*0.195,h*0.40); sx.closePath(); sx.fill();
+    sx.fillStyle="rgba(255,230,190,0.9)"; sx.fillRect(w*0.205,h*0.395,w*0.03,4);
+    sx.strokeStyle="#c9a27a"; sx.lineWidth=3; sx.beginPath(); sx.moveTo(w*0.22,h*0.40); sx.lineTo(w*0.22,h*0.60); sx.stroke();
+    sx.fillStyle="#c9a27a"; sx.beginPath(); sx.ellipse(w*0.22,h*0.615,w*0.035,5,0,0,Math.PI*2); sx.fill();
+    /* envelope */
+    var ex=w*0.44, ey=h*0.72, ew=w*0.20, eh=h*0.15;
+    sx.fillStyle="rgba(0,0,0,0.30)"; sx.beginPath(); sx.ellipse(ex+ew/2,ey+eh+6,ew*0.6,7,0,0,Math.PI*2); sx.fill();
+    sx.fillStyle="#f3e7d8"; sx.fillRect(ex,ey,ew,eh);
+    sx.fillStyle="#e6d6c2"; sx.beginPath(); sx.moveTo(ex,ey); sx.lineTo(ex+ew/2,ey+eh*0.62); sx.lineTo(ex+ew,ey); sx.closePath(); sx.fill();
+    var pulse=0.5+0.5*Math.sin(ts/700);
+    sx.fillStyle="rgba(180,58,74,"+(0.75+0.25*pulse).toFixed(2)+")";
+    sx.beginPath(); sx.arc(ex+ew/2,ey+eh*0.62,eh*0.19,0,Math.PI*2); sx.fill();
+    sx.fillStyle="rgba(255,255,255,0.85)"; sx.font="700 "+Math.round(h*0.026)+"px Tahoma, Arial"; sx.textAlign="center"; sx.textBaseline="middle";
+    sx.fillText("AK", ex+ew/2, ey+eh*0.63);
+    /* candle */
+    var kx=w*0.74, ky=h*0.86;
+    sx.fillStyle="#efe3d0"; sx.fillRect(kx,ky-h*0.10,w*0.022,h*0.10);
+    var fl=0.7+0.3*Math.sin(ts/220);
+    sx.fillStyle="rgba(255,190,90,"+fl.toFixed(2)+")";
+    sx.beginPath(); sx.ellipse(kx+w*0.011,ky-h*0.115,w*0.007,h*0.016*fl,0,0,Math.PI*2); sx.fill();
+    sx.fillStyle="rgba(0,0,0,0.22)"; sx.beginPath(); sx.ellipse(kx+w*0.011,ky+3,w*0.022,4,0,0,Math.PI*2); sx.fill();
+    /* AK125 chip on wall, clear of window/lamp */
+    sx.fillStyle="rgba(18,14,24,0.72)"; sx.fillRect(w*0.03,h*0.05,w*0.26,h*0.075);
+    sx.fillStyle="#f6c7a1"; sx.font="700 "+Math.round(h*0.028)+"px Tahoma, Arial";
+    sx.fillText("Eng Amer Karim · AK125", w*0.16, h*0.088);
+  }
+
+  function loop(ts){ drawScene(ts); requestAnimationFrame(loop); }
+  renderList(); tick(); setInterval(tick,1000); requestAnimationFrame(loop);
+  window.addEventListener("resize",function(){ drawScene(performance.now()); });
+
+  window.__wisal={boxes:load,add:function(body,ms){ var a=load(); var at=Date.now()+ms; a.push({id:"b"+at,at:at,body:body}); save(a); renderList(); tick(); return at; },
+    diff:diff,openNow:function(id){ var b=load().filter(function(x){return x.id===id;})[0]; return !!b&&b.at<=Date.now(); },
+    errors:errs,clear:function(){ save([]); renderList(); tick(); }};
+})();
+</script>
+</body>
+</html>
